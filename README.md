@@ -4,6 +4,10 @@
 
 Kastamonu Üniversitesi Bilgisayar Mühendisliği, Makine Öğrenmesinin Temelleri dersi final projesi olarak geliştirildi.
 
+<p align="center">
+  <img src="docs/arayuz.png" alt="Masaüstü uygulamasında örnek bir öğrenci için tahmin ekranı" width="820">
+</p>
+
 **Öne çıkan sonuç:** 10 katlı çapraz doğrulamada en yüksek makro F1 değerini yapay sinir ağı verdi (0,711; doğruluk %77,9). Öznitelik sayısı 36'dan 15'e indirildiğinde başarı korundu.
 
 ![Öznitelik seçiminden önce ve sonra model başarıları](sonuclar/oznitelik_secimi/once_sonra_karsilastirma.png)
