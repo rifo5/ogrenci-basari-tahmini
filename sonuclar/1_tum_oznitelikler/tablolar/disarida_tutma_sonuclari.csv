@@ -1,0 +1,8 @@
+﻿Model,Model adı,Tür,Doğruluk,Kesinlik,Duyarlılık,Özgüllük,F1-skoru,AUC
+LR,Lojistik Regresyon,Sınıflandırıcı,0.7672,0.7122,0.6847,0.8719,0.693,0.8812
+KNN,K-En Yakın Komşu,Sınıflandırıcı,0.7096,0.6494,0.613,0.8344,0.6216,0.8013
+DVM,Destek Vektör Makinesi,Sınıflandırıcı,0.7616,0.7069,0.6757,0.8673,0.6852,0.8532
+KA,Karar Ağacı,Sınıflandırıcı,0.7299,0.6696,0.6385,0.8487,0.647,0.842
+YSA,Yapay Sinir Ağı (MLP),Sınıflandırıcı,0.7514,0.6911,0.6774,0.8671,0.6827,0.876
+RO,Rastgele Orman,Topluluk öğrenmesi,0.7718,0.7282,0.6647,0.8671,0.6721,0.887
+GB,Gradyan Artırma,Topluluk öğrenmesi,0.7582,0.6972,0.6783,0.8691,0.685,0.8818

@@ -1,0 +1,61 @@
+﻿Örnek,Öznitelik,Ad,Değer,SHAP,LIME
+dogru_Dropout - Gerçek: Okulu Bırakma  |  Tahmin: Okulu Bırakma (%95),Curricular units 2nd sem (approved),2.Dön. Geçilen ders sayısı,0,0.3171,0.3985
+dogru_Dropout - Gerçek: Okulu Bırakma  |  Tahmin: Okulu Bırakma (%95),Curricular units 2nd sem (grade),2.Dön. Not ortalaması (0-20),0,0.1685,0.0934
+dogru_Dropout - Gerçek: Okulu Bırakma  |  Tahmin: Okulu Bırakma (%95),Curricular units 1st sem (approved),1.Dön. Geçilen ders sayısı,0,0.1248,0.133
+dogru_Dropout - Gerçek: Okulu Bırakma  |  Tahmin: Okulu Bırakma (%95),Curricular units 2nd sem (evaluations),2.Dön. Girilen sınav/değerlendirme sayısı,0,0.0699,0.0289
+dogru_Dropout - Gerçek: Okulu Bırakma  |  Tahmin: Okulu Bırakma (%95),Curricular units 2nd sem (enrolled),2.Dön. Kayıtlı ders sayısı,5,-0.0669,-0.2132
+dogru_Dropout - Gerçek: Okulu Bırakma  |  Tahmin: Okulu Bırakma (%95),Unemployment rate,İşsizlik oranı (%),16.2,0.0623,0.0731
+dogru_Dropout - Gerçek: Okulu Bırakma  |  Tahmin: Okulu Bırakma (%95),Curricular units 1st sem (evaluations),1.Dön. Girilen sınav/değerlendirme sayısı,0,0.0289,0.017
+dogru_Dropout - Gerçek: Okulu Bırakma  |  Tahmin: Okulu Bırakma (%95),Application mode,Başvuru şekli,2. aşama - genel kontenjan,0.0281,0.0384
+dogru_Dropout - Gerçek: Okulu Bırakma  |  Tahmin: Okulu Bırakma (%95),Curricular units 1st sem (enrolled),1.Dön. Kayıtlı ders sayısı,5,-0.0231,-0.1188
+dogru_Dropout - Gerçek: Okulu Bırakma  |  Tahmin: Okulu Bırakma (%95),Tuition fees up to date,Harç ödemeleri güncel,Evet,-0.0165,-0.3054
+dogru_Dropout - Gerçek: Okulu Bırakma  |  Tahmin: Okulu Bırakma (%95),Age at enrollment,Kayıt yaşı,19,-0.0161,-0.0655
+dogru_Dropout - Gerçek: Okulu Bırakma  |  Tahmin: Okulu Bırakma (%95),Father's qualification,Babanın eğitim durumu,Ortaöğretim (12. sınıf) veya dengi,0.011,0.0286
+dogru_Dropout - Gerçek: Okulu Bırakma  |  Tahmin: Okulu Bırakma (%95),Course,Bölüm,Bilgisayar Mühendisliği,-0.0073,0.0276
+dogru_Dropout - Gerçek: Okulu Bırakma  |  Tahmin: Okulu Bırakma (%95),Mother's occupation,Annenin mesleği,Niteliksiz işçi,-0.0027,0.0039
+dogru_Dropout - Gerçek: Okulu Bırakma  |  Tahmin: Okulu Bırakma (%95),Scholarship holder,Burslu,Hayır,0.0,0.0458
+dogru_Enrolled - Gerçek: Öğrenime Devam  |  Tahmin: Öğrenime Devam (%60),Course,Bölüm,Temel Eğitim (Öğretmenlik),0.1214,0.0379
+dogru_Enrolled - Gerçek: Öğrenime Devam  |  Tahmin: Öğrenime Devam (%60),Curricular units 2nd sem (approved),2.Dön. Geçilen ders sayısı,6,0.0702,-0.0003
+dogru_Enrolled - Gerçek: Öğrenime Devam  |  Tahmin: Öğrenime Devam (%60),Mother's occupation,Annenin mesleği,Entelektüel ve bilimsel meslekler,0.069,0.0605
+dogru_Enrolled - Gerçek: Öğrenime Devam  |  Tahmin: Öğrenime Devam (%60),Curricular units 2nd sem (evaluations),2.Dön. Girilen sınav/değerlendirme sayısı,12,0.0591,0.0954
+dogru_Enrolled - Gerçek: Öğrenime Devam  |  Tahmin: Öğrenime Devam (%60),Scholarship holder,Burslu,Hayır,0.0343,0.0055
+dogru_Enrolled - Gerçek: Öğrenime Devam  |  Tahmin: Öğrenime Devam (%60),Unemployment rate,İşsizlik oranı (%),13.9,-0.0312,-0.0183
+dogru_Enrolled - Gerçek: Öğrenime Devam  |  Tahmin: Öğrenime Devam (%60),Curricular units 1st sem (evaluations),1.Dön. Girilen sınav/değerlendirme sayısı,10,0.0212,0.0163
+dogru_Enrolled - Gerçek: Öğrenime Devam  |  Tahmin: Öğrenime Devam (%60),Father's qualification,Babanın eğitim durumu,Ortaöğretim (12. sınıf) veya dengi,0.0168,0.0107
+dogru_Enrolled - Gerçek: Öğrenime Devam  |  Tahmin: Öğrenime Devam (%60),Application mode,Başvuru şekli,1. aşama - genel kontenjan,0.016,0.0077
+dogru_Enrolled - Gerçek: Öğrenime Devam  |  Tahmin: Öğrenime Devam (%60),Curricular units 2nd sem (grade),2.Dön. Not ortalaması (0-20),12.83,0.0154,-0.007
+dogru_Enrolled - Gerçek: Öğrenime Devam  |  Tahmin: Öğrenime Devam (%60),Curricular units 1st sem (enrolled),1.Dön. Kayıtlı ders sayısı,7,0.0142,0.0178
+dogru_Enrolled - Gerçek: Öğrenime Devam  |  Tahmin: Öğrenime Devam (%60),Tuition fees up to date,Harç ödemeleri güncel,Evet,0.012,0.0919
+dogru_Enrolled - Gerçek: Öğrenime Devam  |  Tahmin: Öğrenime Devam (%60),Age at enrollment,Kayıt yaşı,18,0.0085,0.0285
+dogru_Enrolled - Gerçek: Öğrenime Devam  |  Tahmin: Öğrenime Devam (%60),Curricular units 2nd sem (enrolled),2.Dön. Kayıtlı ders sayısı,7,-0.0057,0.0031
+dogru_Enrolled - Gerçek: Öğrenime Devam  |  Tahmin: Öğrenime Devam (%60),Curricular units 1st sem (approved),1.Dön. Geçilen ders sayısı,6,0.0026,-0.0408
+dogru_Graduate - Gerçek: Mezuniyet  |  Tahmin: Mezuniyet (%90),Curricular units 2nd sem (approved),2.Dön. Geçilen ders sayısı,11,0.522,0.434
+dogru_Graduate - Gerçek: Mezuniyet  |  Tahmin: Mezuniyet (%90),Curricular units 1st sem (approved),1.Dön. Geçilen ders sayısı,10,0.2523,0.2842
+dogru_Graduate - Gerçek: Mezuniyet  |  Tahmin: Mezuniyet (%90),Curricular units 2nd sem (enrolled),2.Dön. Kayıtlı ders sayısı,11,-0.1549,-0.2183
+dogru_Graduate - Gerçek: Mezuniyet  |  Tahmin: Mezuniyet (%90),Curricular units 1st sem (enrolled),1.Dön. Kayıtlı ders sayısı,10,-0.1259,-0.2218
+dogru_Graduate - Gerçek: Mezuniyet  |  Tahmin: Mezuniyet (%90),Curricular units 2nd sem (evaluations),2.Dön. Girilen sınav/değerlendirme sayısı,11,-0.0399,-0.0629
+dogru_Graduate - Gerçek: Mezuniyet  |  Tahmin: Mezuniyet (%90),Mother's occupation,Annenin mesleği,Entelektüel ve bilimsel meslekler,-0.037,-0.0329
+dogru_Graduate - Gerçek: Mezuniyet  |  Tahmin: Mezuniyet (%90),Curricular units 1st sem (evaluations),1.Dön. Girilen sınav/değerlendirme sayısı,12,-0.0333,-0.058
+dogru_Graduate - Gerçek: Mezuniyet  |  Tahmin: Mezuniyet (%90),Course,Bölüm,İletişim Tasarımı,-0.0188,0.0196
+dogru_Graduate - Gerçek: Mezuniyet  |  Tahmin: Mezuniyet (%90),Curricular units 2nd sem (grade),2.Dön. Not ortalaması (0-20),12.27,0.0183,0.0252
+dogru_Graduate - Gerçek: Mezuniyet  |  Tahmin: Mezuniyet (%90),Tuition fees up to date,Harç ödemeleri güncel,Evet,0.0177,0.1808
+dogru_Graduate - Gerçek: Mezuniyet  |  Tahmin: Mezuniyet (%90),Scholarship holder,Burslu,Hayır,-0.0177,-0.0536
+dogru_Graduate - Gerçek: Mezuniyet  |  Tahmin: Mezuniyet (%90),Age at enrollment,Kayıt yaşı,20,0.0172,-0.001
+dogru_Graduate - Gerçek: Mezuniyet  |  Tahmin: Mezuniyet (%90),Application mode,Başvuru şekli,Kurum/bölüm değişikliği,-0.0097,0.0167
+dogru_Graduate - Gerçek: Mezuniyet  |  Tahmin: Mezuniyet (%90),Father's qualification,Babanın eğitim durumu,Ortaöğretim (12. sınıf) veya dengi,-0.0074,-0.0178
+dogru_Graduate - Gerçek: Mezuniyet  |  Tahmin: Mezuniyet (%90),Unemployment rate,İşsizlik oranı (%),11.1,-0.0026,0.006
+hatali_tahmin - Gerçek: Okulu Bırakma  |  Tahmin: Mezuniyet (%99),Curricular units 2nd sem (approved),2.Dön. Geçilen ders sayısı,6,0.1622,0.1669
+hatali_tahmin - Gerçek: Okulu Bırakma  |  Tahmin: Mezuniyet (%99),Curricular units 2nd sem (grade),2.Dön. Not ortalaması (0-20),17.43,0.1368,0.1006
+hatali_tahmin - Gerçek: Okulu Bırakma  |  Tahmin: Mezuniyet (%99),Course,Bölüm,Sosyal Hizmet,0.0933,0.1437
+hatali_tahmin - Gerçek: Okulu Bırakma  |  Tahmin: Mezuniyet (%99),Curricular units 1st sem (approved),1.Dön. Geçilen ders sayısı,6,0.0685,0.0931
+hatali_tahmin - Gerçek: Okulu Bırakma  |  Tahmin: Mezuniyet (%99),Tuition fees up to date,Harç ödemeleri güncel,Evet,0.036,0.1987
+hatali_tahmin - Gerçek: Okulu Bırakma  |  Tahmin: Mezuniyet (%99),Father's qualification,Babanın eğitim durumu,Yükseköğretim - lisans (degree),-0.0112,-0.0027
+hatali_tahmin - Gerçek: Okulu Bırakma  |  Tahmin: Mezuniyet (%99),Age at enrollment,Kayıt yaşı,18,0.0109,0.032
+hatali_tahmin - Gerçek: Okulu Bırakma  |  Tahmin: Mezuniyet (%99),Scholarship holder,Burslu,Hayır,-0.0087,-0.0409
+hatali_tahmin - Gerçek: Okulu Bırakma  |  Tahmin: Mezuniyet (%99),Curricular units 1st sem (evaluations),1.Dön. Girilen sınav/değerlendirme sayısı,6,0.0082,0.0624
+hatali_tahmin - Gerçek: Okulu Bırakma  |  Tahmin: Mezuniyet (%99),Curricular units 2nd sem (enrolled),2.Dön. Kayıtlı ders sayısı,6,0.0074,0.0201
+hatali_tahmin - Gerçek: Okulu Bırakma  |  Tahmin: Mezuniyet (%99),Curricular units 1st sem (enrolled),1.Dön. Kayıtlı ders sayısı,6,0.0066,-0.0029
+hatali_tahmin - Gerçek: Okulu Bırakma  |  Tahmin: Mezuniyet (%99),Unemployment rate,İşsizlik oranı (%),11.1,0.0052,-0.0011
+hatali_tahmin - Gerçek: Okulu Bırakma  |  Tahmin: Mezuniyet (%99),Curricular units 2nd sem (evaluations),2.Dön. Girilen sınav/değerlendirme sayısı,7,0.0037,0.0173
+hatali_tahmin - Gerçek: Okulu Bırakma  |  Tahmin: Mezuniyet (%99),Mother's occupation,Annenin mesleği,Orta düzey teknisyen ve meslekler,-0.0022,-0.0048
+hatali_tahmin - Gerçek: Okulu Bırakma  |  Tahmin: Mezuniyet (%99),Application mode,Başvuru şekli,2. aşama - genel kontenjan,0.0006,-0.0006

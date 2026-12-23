@@ -1,0 +1,37 @@
+﻿Sıra,Öznitelik,Türkçe adı,LR,RO,GB,Ortalama,Seçildi
+1,Curricular units 2nd sem (approved),2.Dön. Geçilen ders sayısı,0.19473,0.05779,0.19657,0.1497,Evet
+2,Tuition fees up to date,Harç ödemeleri güncel,0.04877,0.03094,0.0571,0.0456,Evet
+3,Curricular units 1st sem (approved),1.Dön. Geçilen ders sayısı,0.09303,0.01474,0.02402,0.04393,Evet
+4,Curricular units 2nd sem (enrolled),2.Dön. Kayıtlı ders sayısı,0.04436,0.00603,0.01828,0.02289,Evet
+5,Course,Bölüm,0.02743,0.01947,0.0203,0.0224,Evet
+6,Curricular units 2nd sem (evaluations),2.Dön. Girilen sınav/değerlendirme sayısı,0.01597,0.00967,0.01313,0.01293,Evet
+7,Curricular units 1st sem (enrolled),1.Dön. Kayıtlı ders sayısı,0.01663,0.00864,0.00995,0.01174,Evet
+8,Curricular units 1st sem (evaluations),1.Dön. Girilen sınav/değerlendirme sayısı,0.00921,0.01256,0.01232,0.01137,Evet
+9,Curricular units 2nd sem (grade),2.Dön. Not ortalaması (0-20),0.01211,0.01335,0.00611,0.01052,Evet
+10,Scholarship holder,Burslu,0.00902,0.00653,0.00797,0.00784,Evet
+11,Application mode,Başvuru şekli,0.01542,-0.00066,0.00545,0.00674,Evet
+12,Unemployment rate,İşsizlik oranı (%),0.00908,0.00096,0.00703,0.00569,Evet
+13,Age at enrollment,Kayıt yaşı,0.00527,0.00314,0.00769,0.00537,Evet
+14,Father's qualification,Babanın eğitim durumu,0.0086,0.00527,0.00199,0.00529,Evet
+15,Mother's occupation,Annenin mesleği,0.00667,-0.00168,0.00627,0.00375,Evet
+16,Curricular units 2nd sem (credited),2.Dön. Muaf olunan ders sayısı,0.00459,0.00049,0.00389,0.00299,Hayır
+17,Application order,Tercih sırası (0 = ilk tercih),0.00438,0.00333,0.00124,0.00298,Hayır
+18,Previous qualification,Önceki eğitim düzeyi,0.00576,0.0024,0.00061,0.00292,Hayır
+19,Admission grade,Giriş puanı (0-200),0.00254,0.00196,0.00403,0.00284,Hayır
+20,GDP,GSYİH büyümesi,0.00187,0.00276,0.00274,0.00246,Hayır
+21,Father's occupation,Babanın mesleği,0.00618,0.00116,-0.00024,0.00237,Hayır
+22,Curricular units 1st sem (grade),1.Dön. Not ortalaması (0-20),0.00082,0.00279,0.00335,0.00232,Hayır
+23,Previous qualification (grade),Önceki eğitim notu (0-200),0.00095,0.00194,0.00259,0.00182,Hayır
+24,Inflation rate,Enflasyon oranı (%),-0.00041,0.00463,0.00082,0.00168,Hayır
+25,Curricular units 1st sem (credited),1.Dön. Muaf olunan ders sayısı,0.00113,0.00216,0.00143,0.00157,Hayır
+26,Curricular units 1st sem (without evaluations),1.Dön. Değerlendirmeye girilmeyen ders,-0.00033,0.00218,0.00101,0.00095,Hayır
+27,Mother's qualification,Annenin eğitim durumu,0.00125,0.00126,-8e-05,0.00081,Hayır
+28,Daytime/evening attendance,Öğretim türü,-0.00025,0.00213,0.0,0.00063,Hayır
+29,Debtor,Borcu var,4e-05,0.00225,-0.00074,0.00052,Hayır
+30,Nacionality,Uyruk,0.00137,0.00022,-0.00045,0.00038,Hayır
+31,Gender,Cinsiyet,0.00068,-0.00079,0.00064,0.00017,Hayır
+32,International,Uluslararası öğrenci,0.00061,-1e-05,-0.00014,0.00016,Hayır
+33,Educational special needs,Özel eğitim ihtiyacı,4e-05,9e-05,0.0,4e-05,Hayır
+34,Curricular units 2nd sem (without evaluations),2.Dön. Değerlendirmeye girilmeyen ders,0.00043,-0.00015,-0.00031,-1e-05,Hayır
+35,Marital status,Medeni durum,-0.00015,0.00034,-0.00076,-0.00019,Hayır
+36,Displaced,Memleketi dışında okuyor,-0.00067,-0.00294,0.00089,-0.00091,Hayır

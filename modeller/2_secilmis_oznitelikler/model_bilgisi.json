@@ -1,0 +1,201 @@
+{
+  "veri_seti": "UCI - Predict Students' Dropout and Academic Success (id=697)",
+  "en_iyi_model": "YSA",
+  "model_adlari": {
+    "LR": "Lojistik Regresyon",
+    "KNN": "K-En Yakın Komşu",
+    "DVM": "Destek Vektör Makinesi",
+    "KA": "Karar Ağacı",
+    "YSA": "Yapay Sinir Ağı (MLP)",
+    "RO": "Rastgele Orman",
+    "GB": "Gradyan Artırma"
+  },
+  "sinif_sirasi": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "oznitelik_kumesi": "Seçilmiş öznitelikler",
+  "oznitelikler": [
+    "Application mode",
+    "Course",
+    "Father's qualification",
+    "Mother's occupation",
+    "Tuition fees up to date",
+    "Scholarship holder",
+    "Age at enrollment",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 2nd sem (enrolled)",
+    "Curricular units 2nd sem (evaluations)",
+    "Curricular units 2nd sem (approved)",
+    "Curricular units 2nd sem (grade)",
+    "Unemployment rate"
+  ],
+  "varsayilanlar": {
+    "Application mode": 1,
+    "Course": 9500,
+    "Father's qualification": 37,
+    "Mother's occupation": 9,
+    "Tuition fees up to date": 1,
+    "Scholarship holder": 0,
+    "Age at enrollment": 20.0,
+    "Curricular units 1st sem (enrolled)": 6.0,
+    "Curricular units 1st sem (evaluations)": 8.0,
+    "Curricular units 1st sem (approved)": 5.0,
+    "Curricular units 2nd sem (enrolled)": 6.0,
+    "Curricular units 2nd sem (evaluations)": 8.0,
+    "Curricular units 2nd sem (approved)": 5.0,
+    "Curricular units 2nd sem (grade)": 12.2,
+    "Unemployment rate": 11.1
+  },
+  "cv_sonuclari": {
+    "LR": {
+      "Doğruluk": 0.7776,
+      "Kesinlik": 0.7323,
+      "Duyarlılık": 0.6942,
+      "Özgüllük": 0.8754,
+      "F1-skoru": 0.7047,
+      "AUC": 0.8895
+    },
+    "KNN": {
+      "Doğruluk": 0.7315,
+      "Kesinlik": 0.6717,
+      "Duyarlılık": 0.6386,
+      "Özgüllük": 0.8486,
+      "F1-skoru": 0.6472,
+      "AUC": 0.8254
+    },
+    "DVM": {
+      "Doğruluk": 0.7758,
+      "Kesinlik": 0.7273,
+      "Duyarlılık": 0.6945,
+      "Özgüllük": 0.8755,
+      "F1-skoru": 0.7049,
+      "AUC": 0.8564
+    },
+    "KA": {
+      "Doğruluk": 0.7541,
+      "Kesinlik": 0.7005,
+      "Duyarlılık": 0.654,
+      "Özgüllük": 0.8588,
+      "F1-skoru": 0.6634,
+      "AUC": 0.8548
+    },
+    "YSA": {
+      "Doğruluk": 0.7794,
+      "Kesinlik": 0.7312,
+      "Duyarlılık": 0.7013,
+      "Özgüllük": 0.878,
+      "F1-skoru": 0.711,
+      "AUC": 0.8937
+    },
+    "RO": {
+      "Doğruluk": 0.7749,
+      "Kesinlik": 0.7285,
+      "Duyarlılık": 0.6819,
+      "Özgüllük": 0.8716,
+      "F1-skoru": 0.693,
+      "AUC": 0.8878
+    },
+    "GB": {
+      "Doğruluk": 0.7769,
+      "Kesinlik": 0.7299,
+      "Duyarlılık": 0.6979,
+      "Özgüllük": 0.8764,
+      "F1-skoru": 0.7078,
+      "AUC": 0.8955
+    }
+  },
+  "disarida_tutma_sonuclari": {
+    "LR": {
+      "Doğruluk": 0.7582,
+      "Kesinlik": 0.696,
+      "Duyarlılık": 0.6677,
+      "Özgüllük": 0.8667,
+      "F1-skoru": 0.6757,
+      "AUC": 0.8775
+    },
+    "KNN": {
+      "Doğruluk": 0.7333,
+      "Kesinlik": 0.679,
+      "Duyarlılık": 0.6473,
+      "Özgüllük": 0.8503,
+      "F1-skoru": 0.6571,
+      "AUC": 0.8172
+    },
+    "DVM": {
+      "Doğruluk": 0.765,
+      "Kesinlik": 0.7119,
+      "Duyarlılık": 0.6873,
+      "Özgüllük": 0.8709,
+      "F1-skoru": 0.6959,
+      "AUC": 0.8524
+    },
+    "KA": {
+      "Doğruluk": 0.7458,
+      "Kesinlik": 0.6954,
+      "Duyarlılık": 0.6482,
+      "Özgüllük": 0.8542,
+      "F1-skoru": 0.6602,
+      "AUC": 0.8541
+    },
+    "YSA": {
+      "Doğruluk": 0.7503,
+      "Kesinlik": 0.6885,
+      "Duyarlılık": 0.6696,
+      "Özgüllük": 0.8648,
+      "F1-skoru": 0.6763,
+      "AUC": 0.8819
+    },
+    "RO": {
+      "Doğruluk": 0.7672,
+      "Kesinlik": 0.7145,
+      "Duyarlılık": 0.6775,
+      "Özgüllük": 0.869,
+      "F1-skoru": 0.6875,
+      "AUC": 0.8864
+    },
+    "GB": {
+      "Doğruluk": 0.7514,
+      "Kesinlik": 0.6824,
+      "Duyarlılık": 0.6594,
+      "Özgüllük": 0.8634,
+      "F1-skoru": 0.6653,
+      "AUC": 0.8826
+    }
+  },
+  "hiperparametreler": {
+    "LR": {
+      "C": "10"
+    },
+    "KNN": {
+      "n_neighbors": "5",
+      "weights": "distance"
+    },
+    "DVM": {
+      "C": "3",
+      "gamma": "scale"
+    },
+    "KA": {
+      "max_depth": "6",
+      "min_samples_leaf": "5"
+    },
+    "YSA": {
+      "alpha": "0.1",
+      "hidden_layer_sizes": "(32,)",
+      "learning_rate_init": "0.0003"
+    },
+    "RO": {
+      "max_depth": "None",
+      "min_samples_leaf": "1",
+      "n_estimators": "200"
+    },
+    "GB": {
+      "learning_rate": "0.1",
+      "max_depth": "3",
+      "n_estimators": "200"
+    }
+  }
+}

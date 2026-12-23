@@ -1,0 +1,9 @@
+﻿Örnek,Senaryo,Okulu Bırakma,Öğrenime Devam,Mezuniyet,Bırakma riski farkı
+dogru_Dropout,Burs alsaydı,0.9425,0.0571,0.0004,-0.0225
+dogru_Dropout,1. dönemde aldığı tüm dersleri geçseydi,0.9243,0.0731,0.0026,-0.0407
+dogru_Dropout,2. dönemde aldığı tüm dersleri geçseydi,0.4963,0.3282,0.1755,-0.4687
+dogru_Enrolled,Burs alsaydı,0.1394,0.543,0.3175,-0.0516
+dogru_Enrolled,1. dönemde aldığı tüm dersleri geçseydi,0.1388,0.5491,0.3121,-0.0522
+dogru_Enrolled,2. dönemde aldığı tüm dersleri geçseydi,0.0892,0.5006,0.4101,-0.1018
+dogru_Graduate,Burs alsaydı,0.0241,0.0195,0.9563,-0.0108
+hatali_tahmin,Burs alsaydı,0.008,0.0211,0.9709,-0.0014

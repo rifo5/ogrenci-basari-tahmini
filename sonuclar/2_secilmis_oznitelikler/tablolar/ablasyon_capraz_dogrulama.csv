@@ -1,0 +1,47 @@
+﻿Tür,Yapılandırma,Model,Öznitelik sayısı,Doğruluk,F1-skoru,McNemar p,Doğruluk farkı,F1 farkı,Anlamlı (α=0.05)
+-,Tam model,LR,15,0.7776,0.7047,,0.0,0.0,-
+-,Tam model,YSA,15,0.7778,0.709,,0.0,0.0,-
+-,Tam model,RO,15,0.7749,0.693,,0.0,0.0,-
+-,Tam model,GB,15,0.7769,0.7078,,0.0,0.0,-
+Öznitelik grubu,1. dönem dersleri çıkarıldı,LR,12,0.7685,0.6892,0.0023,-0.009,-0.0155,Evet
+Öznitelik grubu,1. dönem dersleri çıkarıldı,YSA,12,0.7737,0.7018,0.3327,-0.0041,-0.0073,Hayır
+Öznitelik grubu,1. dönem dersleri çıkarıldı,RO,12,0.7631,0.6776,0.0019,-0.0118,-0.0154,Evet
+Öznitelik grubu,1. dönem dersleri çıkarıldı,GB,12,0.767,0.6953,0.0036,-0.0099,-0.0125,Evet
+Öznitelik grubu,2. dönem dersleri çıkarıldı,LR,11,0.7401,0.6429,0.0,-0.0375,-0.0618,Evet
+Öznitelik grubu,2. dönem dersleri çıkarıldı,YSA,11,0.7444,0.6608,0.0,-0.0335,-0.0483,Evet
+Öznitelik grubu,2. dönem dersleri çıkarıldı,RO,11,0.7392,0.6471,0.0,-0.0357,-0.0459,Evet
+Öznitelik grubu,2. dönem dersleri çıkarıldı,GB,11,0.7471,0.6642,0.0,-0.0298,-0.0436,Evet
+Öznitelik grubu,Her iki dönem çıkarıldı,LR,8,0.6368,0.5173,0.0,-0.1408,-0.1873,Evet
+Öznitelik grubu,Her iki dönem çıkarıldı,YSA,8,0.6404,0.5311,0.0,-0.1374,-0.178,Evet
+Öznitelik grubu,Her iki dönem çıkarıldı,RO,8,0.6175,0.5142,0.0,-0.1573,-0.1788,Evet
+Öznitelik grubu,Her iki dönem çıkarıldı,GB,8,0.6449,0.5328,0.0,-0.132,-0.175,Evet
+Öznitelik grubu,Burs / borç / harç çıkarıldı,LR,13,0.7541,0.671,0.0,-0.0235,-0.0337,Evet
+Öznitelik grubu,Burs / borç / harç çıkarıldı,YSA,13,0.757,0.6855,0.0,-0.0208,-0.0235,Evet
+Öznitelik grubu,Burs / borç / harç çıkarıldı,RO,13,0.7464,0.6595,0.0,-0.0285,-0.0335,Evet
+Öznitelik grubu,Burs / borç / harç çıkarıldı,GB,13,0.7514,0.6727,0.0,-0.0255,-0.0351,Evet
+Öznitelik grubu,Makroekonomik çıkarıldı,LR,14,0.776,0.7011,0.5823,-0.0016,-0.0035,Hayır
+Öznitelik grubu,Makroekonomik çıkarıldı,YSA,14,0.7778,0.7093,0.9458,-0.0,0.0002,Hayır
+Öznitelik grubu,Makroekonomik çıkarıldı,RO,14,0.7751,0.6975,1.0,0.0002,0.0045,Hayır
+Öznitelik grubu,Makroekonomik çıkarıldı,GB,14,0.7773,0.7075,0.9322,0.0004,-0.0003,Hayır
+Öznitelik grubu,"Aile (eğitim, meslek) çıkarıldı",LR,13,0.7733,0.6909,0.1928,-0.0043,-0.0138,Hayır
+Öznitelik grubu,"Aile (eğitim, meslek) çıkarıldı",YSA,13,0.7731,0.6951,0.214,-0.0047,-0.0139,Hayır
+Öznitelik grubu,"Aile (eğitim, meslek) çıkarıldı",RO,13,0.7663,0.6859,0.0238,-0.0086,-0.0071,Evet
+Öznitelik grubu,"Aile (eğitim, meslek) çıkarıldı",GB,13,0.7701,0.6938,0.0474,-0.0068,-0.014,Evet
+Öznitelik grubu,Bölüm ve başvuru çıkarıldı,LR,13,0.769,0.6946,0.0276,-0.0086,-0.0101,Evet
+Öznitelik grubu,Bölüm ve başvuru çıkarıldı,YSA,13,0.7728,0.7025,0.2617,-0.005,-0.0066,Hayır
+Öznitelik grubu,Bölüm ve başvuru çıkarıldı,RO,13,0.7624,0.6829,0.0012,-0.0124,-0.0101,Evet
+Öznitelik grubu,Bölüm ve başvuru çıkarıldı,GB,13,0.7731,0.7049,0.3047,-0.0038,-0.0029,Hayır
+Öznitelik grubu,Kişisel bilgiler çıkarıldı,LR,14,0.7755,0.7015,0.2718,-0.002,-0.0032,Hayır
+Öznitelik grubu,Kişisel bilgiler çıkarıldı,YSA,14,0.778,0.7096,1.0,0.0002,0.0006,Hayır
+Öznitelik grubu,Kişisel bilgiler çıkarıldı,RO,14,0.7751,0.6933,1.0,0.0002,0.0004,Hayır
+Öznitelik grubu,Kişisel bilgiler çıkarıldı,GB,14,0.771,0.6996,0.0346,-0.0059,-0.0082,Evet
+Bileşen,Ölçekleme yok,LR,15,0.7771,0.7045,0.6875,-0.0005,-0.0002,Hayır
+Bileşen,Ölçekleme yok,YSA,15,0.7758,0.698,0.6018,-0.002,-0.0111,Hayır
+Bileşen,Ölçekleme yok,RO,15,0.7767,0.6965,0.1698,0.0018,0.0035,Hayır
+Bileşen,Ölçekleme yok,GB,15,0.7769,0.7078,1.0,0.0,0.0,Hayır
+Bileşen,One-hot kodlama yok,LR,15,0.7629,0.6805,0.0006,-0.0147,-0.0242,Evet
+Bileşen,One-hot kodlama yok,YSA,15,0.7688,0.6896,0.046,-0.0091,-0.0194,Evet
+Bileşen,One-hot kodlama yok,RO,15,0.7749,0.7013,0.9481,-0.0,0.0083,Hayır
+Bileşen,One-hot kodlama yok,GB,15,0.7774,0.709,0.9445,0.0005,0.0012,Hayır
+Bileşen,YSA: gizli katman yok,YSA,15,0.7728,0.6898,0.2448,-0.005,-0.0192,Hayır
+Bileşen,YSA: L2 düzenlileştirme yok,YSA,15,0.7744,0.711,0.2699,-0.0034,0.0019,Hayır

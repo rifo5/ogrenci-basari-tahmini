@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+ogrenci_ai_raporu*.pdf

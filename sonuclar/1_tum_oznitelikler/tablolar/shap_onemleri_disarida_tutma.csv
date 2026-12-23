@@ -1,0 +1,37 @@
+﻿Öznitelik,Türkçe adı,Okulu Bırakma,Öğrenime Devam,Mezuniyet,Toplam
+Curricular units 2nd sem (approved),2.Dön. Geçilen ders sayısı,0.18972,0.05629,0.21452,0.46052
+Curricular units 1st sem (approved),1.Dön. Geçilen ders sayısı,0.08967,0.05395,0.14106,0.28468
+Tuition fees up to date,Harç ödemeleri güncel,0.07296,0.02701,0.04832,0.14829
+Course,Bölüm,0.04174,0.04522,0.05102,0.13798
+Curricular units 2nd sem (enrolled),2.Dön. Kayıtlı ders sayısı,0.05931,0.01283,0.06094,0.13308
+Curricular units 1st sem (enrolled),1.Dön. Kayıtlı ders sayısı,0.03066,0.01322,0.04223,0.08611
+Curricular units 2nd sem (evaluations),2.Dön. Girilen sınav/değerlendirme sayısı,0.01502,0.04105,0.02636,0.08243
+Scholarship holder,Burslu,0.01494,0.02112,0.03314,0.0692
+Unemployment rate,İşsizlik oranı (%),0.0311,0.0255,0.01064,0.06723
+Curricular units 2nd sem (grade),2.Dön. Not ortalaması (0-20),0.03034,0.0128,0.0207,0.06384
+Father's occupation,Babanın mesleği,0.02151,0.02614,0.01444,0.06208
+Mother's occupation,Annenin mesleği,0.01523,0.02215,0.01764,0.05503
+Curricular units 1st sem (evaluations),1.Dön. Girilen sınav/değerlendirme sayısı,0.01149,0.02602,0.01592,0.05343
+Application mode,Başvuru şekli,0.02143,0.01986,0.01211,0.0534
+Mother's qualification,Annenin eğitim durumu,0.02146,0.01671,0.00827,0.04644
+Age at enrollment,Kayıt yaşı,0.02155,0.01403,0.00918,0.04476
+Father's qualification,Babanın eğitim durumu,0.0149,0.01485,0.01475,0.04451
+Displaced,Memleketi dışında okuyor,0.01727,0.01205,0.01188,0.0412
+Debtor,Borcu var,0.01551,0.00704,0.01808,0.04064
+Curricular units 1st sem (grade),1.Dön. Not ortalaması (0-20),0.00522,0.01763,0.01736,0.04021
+Gender,Cinsiyet,0.01593,0.00893,0.01056,0.03542
+Curricular units 2nd sem (credited),2.Dön. Muaf olunan ders sayısı,0.01733,0.00914,0.0085,0.03497
+GDP,GSYİH büyümesi,0.01296,0.00854,0.00925,0.03075
+Previous qualification,Önceki eğitim düzeyi,0.01038,0.01423,0.00563,0.03025
+Application order,Tercih sırası (0 = ilk tercih),0.01064,0.01288,0.00492,0.02845
+Inflation rate,Enflasyon oranı (%),0.0085,0.00945,0.0078,0.02576
+Admission grade,Giriş puanı (0-200),0.00946,0.01081,0.00519,0.02546
+Previous qualification (grade),Önceki eğitim notu (0-200),0.00578,0.0056,0.00686,0.01825
+Daytime/evening attendance,Öğretim türü,0.00667,0.00442,0.00551,0.0166
+Curricular units 1st sem (credited),1.Dön. Muaf olunan ders sayısı,0.00414,0.00382,0.00709,0.01505
+Curricular units 2nd sem (without evaluations),2.Dön. Değerlendirmeye girilmeyen ders,0.00385,0.00438,0.00642,0.01465
+International,Uluslararası öğrenci,0.00594,0.00434,0.0033,0.01358
+Curricular units 1st sem (without evaluations),1.Dön. Değerlendirmeye girilmeyen ders,0.00569,0.00496,0.00243,0.01308
+Marital status,Medeni durum,0.00345,0.00345,0.00527,0.01217
+Nacionality,Uyruk,0.00242,0.00151,0.00141,0.00533
+Educational special needs,Özel eğitim ihtiyacı,0.0,0.0,0.0,0.0

@@ -1,0 +1,4 @@
+﻿Sınıf,Kesinlik,Duyarlılık,Özgüllük,F1-skoru,AUC,Örnek sayısı
+Okulu Bırakma,0.8147,0.7643,0.9177,0.7887,0.9198,1421
+Öğrenime Devam,0.5423,0.4358,0.9196,0.4832,0.8247,794
+Mezuniyet,0.8157,0.9058,0.7959,0.8584,0.9256,2209

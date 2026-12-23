@@ -1,0 +1,243 @@
+{
+  "veri_seti": "UCI - Predict Students' Dropout and Academic Success (id=697)",
+  "en_iyi_model": "YSA",
+  "model_adlari": {
+    "LR": "Lojistik Regresyon",
+    "KNN": "K-En Yakın Komşu",
+    "DVM": "Destek Vektör Makinesi",
+    "KA": "Karar Ağacı",
+    "YSA": "Yapay Sinir Ağı (MLP)",
+    "RO": "Rastgele Orman",
+    "GB": "Gradyan Artırma"
+  },
+  "sinif_sirasi": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "oznitelik_kumesi": "Tüm öznitelikler",
+  "oznitelikler": [
+    "Marital status",
+    "Application mode",
+    "Application order",
+    "Course",
+    "Daytime/evening attendance",
+    "Previous qualification",
+    "Previous qualification (grade)",
+    "Nacionality",
+    "Mother's qualification",
+    "Father's qualification",
+    "Mother's occupation",
+    "Father's occupation",
+    "Admission grade",
+    "Displaced",
+    "Educational special needs",
+    "Debtor",
+    "Tuition fees up to date",
+    "Gender",
+    "Scholarship holder",
+    "Age at enrollment",
+    "International",
+    "Curricular units 1st sem (credited)",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)",
+    "Curricular units 2nd sem (credited)",
+    "Curricular units 2nd sem (enrolled)",
+    "Curricular units 2nd sem (evaluations)",
+    "Curricular units 2nd sem (approved)",
+    "Curricular units 2nd sem (grade)",
+    "Curricular units 2nd sem (without evaluations)",
+    "Unemployment rate",
+    "Inflation rate",
+    "GDP"
+  ],
+  "varsayilanlar": {
+    "Marital status": 1,
+    "Application mode": 1,
+    "Application order": 1.0,
+    "Course": 9500,
+    "Daytime/evening attendance": 1,
+    "Previous qualification": 1,
+    "Previous qualification (grade)": 133.1,
+    "Nacionality": 1,
+    "Mother's qualification": 1,
+    "Father's qualification": 37,
+    "Mother's occupation": 9,
+    "Father's occupation": 9,
+    "Admission grade": 126.1,
+    "Displaced": 1,
+    "Educational special needs": 0,
+    "Debtor": 0,
+    "Tuition fees up to date": 1,
+    "Gender": 0,
+    "Scholarship holder": 0,
+    "Age at enrollment": 20.0,
+    "International": 0,
+    "Curricular units 1st sem (credited)": 0.0,
+    "Curricular units 1st sem (enrolled)": 6.0,
+    "Curricular units 1st sem (evaluations)": 8.0,
+    "Curricular units 1st sem (approved)": 5.0,
+    "Curricular units 1st sem (grade)": 12.285714285714286,
+    "Curricular units 1st sem (without evaluations)": 0.0,
+    "Curricular units 2nd sem (credited)": 0.0,
+    "Curricular units 2nd sem (enrolled)": 6.0,
+    "Curricular units 2nd sem (evaluations)": 8.0,
+    "Curricular units 2nd sem (approved)": 5.0,
+    "Curricular units 2nd sem (grade)": 12.2,
+    "Curricular units 2nd sem (without evaluations)": 0.0,
+    "Unemployment rate": 11.1,
+    "Inflation rate": 1.4,
+    "GDP": 0.32
+  },
+  "cv_sonuclari": {
+    "LR": {
+      "Doğruluk": 0.7801,
+      "Kesinlik": 0.7355,
+      "Duyarlılık": 0.6948,
+      "Özgüllük": 0.8765,
+      "F1-skoru": 0.7046,
+      "AUC": 0.8916
+    },
+    "KNN": {
+      "Doğruluk": 0.7129,
+      "Kesinlik": 0.6575,
+      "Duyarlılık": 0.6149,
+      "Özgüllük": 0.8349,
+      "F1-skoru": 0.6242,
+      "AUC": 0.8138
+    },
+    "DVM": {
+      "Doğruluk": 0.7792,
+      "Kesinlik": 0.7359,
+      "Duyarlılık": 0.6925,
+      "Özgüllük": 0.8746,
+      "F1-skoru": 0.7048,
+      "AUC": 0.8618
+    },
+    "KA": {
+      "Doğruluk": 0.7516,
+      "Kesinlik": 0.6997,
+      "Duyarlılık": 0.6547,
+      "Özgüllük": 0.8582,
+      "F1-skoru": 0.6645,
+      "AUC": 0.8509
+    },
+    "YSA": {
+      "Doğruluk": 0.776,
+      "Kesinlik": 0.7249,
+      "Duyarlılık": 0.702,
+      "Özgüllük": 0.8778,
+      "F1-skoru": 0.7101,
+      "AUC": 0.8902
+    },
+    "RO": {
+      "Doğruluk": 0.7751,
+      "Kesinlik": 0.7418,
+      "Duyarlılık": 0.6736,
+      "Özgüllük": 0.8684,
+      "F1-skoru": 0.6846,
+      "AUC": 0.8897
+    },
+    "GB": {
+      "Doğruluk": 0.7789,
+      "Kesinlik": 0.7311,
+      "Duyarlılık": 0.6983,
+      "Özgüllük": 0.8772,
+      "F1-skoru": 0.7083,
+      "AUC": 0.8951
+    }
+  },
+  "disarida_tutma_sonuclari": {
+    "LR": {
+      "Doğruluk": 0.7672,
+      "Kesinlik": 0.7122,
+      "Duyarlılık": 0.6847,
+      "Özgüllük": 0.8719,
+      "F1-skoru": 0.693,
+      "AUC": 0.8812
+    },
+    "KNN": {
+      "Doğruluk": 0.7096,
+      "Kesinlik": 0.6494,
+      "Duyarlılık": 0.613,
+      "Özgüllük": 0.8344,
+      "F1-skoru": 0.6216,
+      "AUC": 0.8013
+    },
+    "DVM": {
+      "Doğruluk": 0.7616,
+      "Kesinlik": 0.7069,
+      "Duyarlılık": 0.6757,
+      "Özgüllük": 0.8673,
+      "F1-skoru": 0.6852,
+      "AUC": 0.8532
+    },
+    "KA": {
+      "Doğruluk": 0.7299,
+      "Kesinlik": 0.6696,
+      "Duyarlılık": 0.6385,
+      "Özgüllük": 0.8487,
+      "F1-skoru": 0.647,
+      "AUC": 0.842
+    },
+    "YSA": {
+      "Doğruluk": 0.7514,
+      "Kesinlik": 0.6911,
+      "Duyarlılık": 0.6774,
+      "Özgüllük": 0.8671,
+      "F1-skoru": 0.6827,
+      "AUC": 0.876
+    },
+    "RO": {
+      "Doğruluk": 0.7718,
+      "Kesinlik": 0.7282,
+      "Duyarlılık": 0.6647,
+      "Özgüllük": 0.8671,
+      "F1-skoru": 0.6721,
+      "AUC": 0.887
+    },
+    "GB": {
+      "Doğruluk": 0.7582,
+      "Kesinlik": 0.6972,
+      "Duyarlılık": 0.6783,
+      "Özgüllük": 0.8691,
+      "F1-skoru": 0.685,
+      "AUC": 0.8818
+    }
+  },
+  "hiperparametreler": {
+    "LR": {
+      "C": "1"
+    },
+    "KNN": {
+      "n_neighbors": "5",
+      "weights": "distance"
+    },
+    "DVM": {
+      "C": "3",
+      "gamma": "0.01"
+    },
+    "KA": {
+      "max_depth": "6",
+      "min_samples_leaf": "5"
+    },
+    "YSA": {
+      "alpha": "0.1",
+      "hidden_layer_sizes": "(32,)",
+      "learning_rate_init": "0.0003"
+    },
+    "RO": {
+      "max_depth": "None",
+      "min_samples_leaf": "1",
+      "n_estimators": "400"
+    },
+    "GB": {
+      "learning_rate": "0.1",
+      "max_depth": "3",
+      "n_estimators": "200"
+    }
+  }
+}

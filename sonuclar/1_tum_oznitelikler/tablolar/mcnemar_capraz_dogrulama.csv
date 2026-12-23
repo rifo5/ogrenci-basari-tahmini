@@ -1,0 +1,22 @@
+﻿Model A,Model B,A doğru / B yanlış,A yanlış / B doğru,Ki-kare,p-değeri,Sonuç (α=0.05)
+LR,KNN,536,239,113.0529,0.0,Anlamlı fark var
+LR,DVM,156,152,0.0292,0.8643,Anlamlı fark yok
+LR,KA,363,237,26.0417,0.0,Anlamlı fark var
+LR,YSA,181,163,0.8401,0.3594,Anlamlı fark yok
+LR,RO,235,213,0.9844,0.3211,Anlamlı fark yok
+LR,GB,193,188,0.042,0.8376,Anlamlı fark yok
+KNN,DVM,184,477,128.9924,0.0,Anlamlı fark var
+KNN,KA,292,463,38.2781,0.0,Anlamlı fark var
+KNN,YSA,237,516,102.6348,0.0,Anlamlı fark var
+KNN,RO,200,475,111.2237,0.0,Anlamlı fark var
+KNN,GB,233,525,111.7164,0.0,Anlamlı fark var
+DVM,KA,321,199,28.1558,0.0,Anlamlı fark var
+DVM,YSA,171,157,0.5152,0.4729,Anlamlı fark yok
+DVM,RO,193,175,0.7853,0.3755,Anlamlı fark yok
+DVM,GB,174,173,0.0,1.0,Anlamlı fark yok
+KA,YSA,277,385,17.2946,0.0,Anlamlı fark var
+KA,RO,182,286,22.6688,0.0,Anlamlı fark var
+KA,GB,196,317,28.0702,0.0,Anlamlı fark var
+YSA,RO,253,249,0.0179,0.8935,Anlamlı fark yok
+YSA,GB,219,232,0.3193,0.572,Anlamlı fark yok
+RO,GB,173,190,0.7052,0.401,Anlamlı fark yok
